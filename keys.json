@@ -1,0 +1,14 @@
+{
+  "global": {
+    "f11": "fullscreen.toggle",
+    "ctrl-shift-y": "mod.open:space-swap",
+    "alt-shift-m": "mod.open:timeline-toggle"
+  },
+  "layout:VoightKampff": {
+    "ctrl-shift-m": "vk-console.markdown",
+    "ctrl-shift-b": "vk-console.index",
+    "ctrl-shift-a": "vk-console.lapd",
+    "ctrl-shift-d": "vk-console.dock",
+    "ctrl-shift-i": "vk-console.vitals"
+  }
+}

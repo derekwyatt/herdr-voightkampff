@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 80" width="240" height="320">
+<defs>
+<radialGradient id="drop"><stop offset="0.5" stop-color="#000" stop-opacity="0.75"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="face" x1="0.1" y1="0" x2="0.5" y2="1"><stop offset="0" stop-color="#aeb4bb"/><stop offset="0.5" stop-color="#7c838b"/><stop offset="1" stop-color="#4b5157"/></linearGradient>
+<linearGradient id="bush" x1="0.15" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="0.35" stop-color="#9aa1a8"/><stop offset="0.7" stop-color="#4a4f55"/><stop offset="1" stop-color="#22262a"/></linearGradient>
+<linearGradient id="rim" x1="0.15" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#3a3f44"/><stop offset="0.6" stop-color="#8f969d"/><stop offset="1" stop-color="#e6e9ec"/></linearGradient>
+<radialGradient id="throat" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#15181a"/></radialGradient>
+<radialGradient id="ball" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#fff"/><stop offset="0.3" stop-color="#b9bec4"/><stop offset="1" stop-color="#25282c"/></radialGradient>
+<linearGradient id="bat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34322e"/><stop offset="0.1" stop-color="#9c978c"/><stop offset="0.27" stop-color="#fdfbf5"/><stop offset="0.4" stop-color="#d2cdc1"/><stop offset="0.55" stop-color="#6e6a61"/><stop offset="0.7" stop-color="#a39e93"/><stop offset="0.86" stop-color="#e3dfd4"/><stop offset="1" stop-color="#3f3c37"/></linearGradient>
+<linearGradient id="root" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="58"><stop offset="0" stop-color="#000" stop-opacity="0.8"/><stop offset="0.5" stop-color="#000" stop-opacity="0.15"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<linearGradient id="away" gradientUnits="userSpaceOnUse" x1="0" y1="50" x2="0" y2="78"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.38"/></linearGradient>
+<radialGradient id="dome" gradientUnits="userSpaceOnUse" cx="27.4" cy="65.9" r="6.5"><stop offset="0" stop-color="#fff" stop-opacity="0.95"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="under" gradientUnits="userSpaceOnUse" cx="27.5" cy="65.5" r="12"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.45"/></radialGradient>
+</defs>
+<ellipse cx="32.5" cy="43.5" rx="27" ry="25.5" fill="url(#drop)"/>
+<polygon points="54.80,40.00 42.40,61.48 17.60,61.48 5.20,40.00 17.60,18.52 42.40,18.52" fill="#08090a"/><polygon points="54.00,40.00 42.00,60.78 39.75,56.89 49.50,40.00" fill="#212427"/><polygon points="42.00,60.78 18.00,60.78 20.25,56.89 39.75,56.89" fill="#222528"/><polygon points="18.00,60.78 6.00,40.00 10.50,40.00 20.25,56.89" fill="#85888b"/><polygon points="6.00,40.00 18.00,19.22 20.25,23.11 10.50,40.00" fill="#e9ecef"/><polygon points="18.00,19.22 42.00,19.22 39.75,23.11 20.25,23.11" fill="#e8ebee"/><polygon points="42.00,19.22 54.00,40.00 49.50,40.00 39.75,23.11" fill="#85888b"/><polygon points="49.50,40.00 39.75,56.89 20.25,56.89 10.50,40.00 20.25,23.11 39.75,23.11" fill="url(#face)" stroke="#f2f4f6" stroke-opacity="0.35" stroke-width="0.5"/>
+<circle cx="30.8" cy="41" r="15" fill="#000" fill-opacity="0.45"/>
+<circle cx="30" cy="40" r="14" fill="#0b0c0d"/>
+<circle cx="30" cy="40" r="13.2" fill="url(#bush)"/>
+<circle cx="30" cy="40" r="12" fill="none" stroke="#0b0c0d" stroke-opacity="0.55" stroke-width="0.6"/>
+<circle cx="30" cy="40" r="10.9" fill="none" stroke="#0b0c0d" stroke-opacity="0.45" stroke-width="0.6"/>
+<circle cx="30" cy="40" r="9.8" fill="url(#rim)"/>
+<circle cx="30" cy="40" r="8.3" fill="url(#throat)"/>
+<circle cx="30" cy="41.4" r="5.6" fill="url(#ball)"/>
+<path d="M26.7 40 C26.4 49 22.5 56 22.5 68.5 A7.5 7.5 0 0 0 37.5 68.5 C37.5 56 33.6 49 33.3 40 Z" transform="translate(3.5 3)" fill="#000" fill-opacity="0.22"/>
+<path d="M26.7 40 C26.4 49 22.5 56 22.5 68.5 A7.5 7.5 0 0 0 37.5 68.5 C37.5 56 33.6 49 33.3 40 Z" transform="translate(6 5)" fill="#000" fill-opacity="0.16"/>
+<path d="M26.7 40 C26.4 49 22.5 56 22.5 68.5 A7.5 7.5 0 0 0 37.5 68.5 C37.5 56 33.6 49 33.3 40 Z" fill="url(#bat)" stroke="#1d1b18" stroke-width="0.5"/>
+<path d="M26.7 40 C26.4 49 22.5 56 22.5 68.5 A7.5 7.5 0 0 0 37.5 68.5 C37.5 56 33.6 49 33.3 40 Z" fill="url(#root)"/>
+<path d="M26.7 40 C26.4 49 22.5 56 22.5 68.5 A7.5 7.5 0 0 0 37.5 68.5 C37.5 56 33.6 49 33.3 40 Z" fill="url(#away)"/>
+<circle cx="30" cy="68.5" r="7.3" fill="url(#under)"/>
+<circle cx="30" cy="68.5" r="7.3" fill="url(#dome)"/>
+</svg>
