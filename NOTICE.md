@@ -17,5 +17,5 @@ This package carries these mods and fonts from other people, each under its own 
 Versions taken on 2026-12-10: herdr-md-review `1609a35`, herdr-over9k `2fde4a4`,
 herdr-usage-limits `862bff4`, skillsgate `7c0ff92`.
 
-Everything else (`claude-restart`, `focus-dim`, `fullscreen`, `link-router`, `panel-head`, `space-swap`, `timeline-toggle`, `vk-alert`, `vk-boot`, `vk-console`, `vk-crown`, `vk-eye`, `vk-pane`, `vk-subjects`, `vk-toast`, the layout and the theme)
+Everything else (`claude-restart`, `focus-dim`, `questions`, `fullscreen`, `link-router`, `panel-head`, `space-swap`, `timeline-toggle`, `vk-alert`, `vk-boot`, `vk-console`, `vk-crown`, `vk-eye`, `vk-pane`, `vk-subjects`, `vk-toast`, the layout and the theme)
 is this package's own, under the MIT licence in [LICENSE](LICENSE).

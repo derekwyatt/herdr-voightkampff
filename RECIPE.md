@@ -151,8 +151,7 @@ and IBM Plex Mono as the UI font. Every housing is `#111315f0` with a 1 px `#333
     `skillsgate-panel` column (400 px, 380–720, hidden) with the `skillsgate` block; `monitor`
     column (360 px, 280–560) with the `agents` block (`vk-eye`).
   - `bottom`: `tabs` block (weight 1, `window_drag`, padding 0/14, `vk-console`) and `usage-limits`
-    (860 px, min 130, padding 0/16, hidden, props `look: "vk"`, `scale: 1.4`, `panelScale: 1.82`,
-    `hiddenWindows: ["claude:weekly_scoped:Fable"]`).
+    (860 px, min 130, padding 0/16, hidden, props `look: "vk"`, `scale: 1.4`, `panelScale: 1.82`).
   - Root floats: `focus-dim`, `space-swap`, `fullscreen` (bottom start), `claude-restart` (top
     centre, `props.look: "vk"`). `link_handlers: ["link-router"]`. `theme: "VoightKampff"`.
 - Options: `markdown` (choice; `set` shows one Markdown block and hides the other), `palette`
@@ -192,6 +191,14 @@ and IBM Plex Mono as the UI font. Every housing is `#111315f0` with a 1 px `#333
 
 ## Watch out
 
+- Questions (the `questions` mod, its own project: herdr-questions): the QUERY key after the Timeline key
+  toggles its window (`mod.open {name: "questions"}`, also Ctrl+Shift+Q), lights while shared
+  `questions.shown` is true and shows the count from shared `questions.open`. A root float `questions`
+  with `props.host` draws nothing and keeps that count current while the window is closed. The window
+  takes this layout's look from the mod's own `LOOKS` table. The `questions` option (a switch) hides the
+  key and stops the host; the float names the mod, so switch it off, never remove it. It runs `sh` and
+  `python3`. Nothing is captured until the person presses Set up in the window, which adds a Stop hook
+  to Claude Code's `settings.json`; its auto-answer switch, off at first, makes one Haiku call per turn.
 - A floating block whose mod is missing shows an error box, so `claude-restart` is never removed;
   switch it off with the `claude_restart` option instead. A hidden block may name a missing mod:
   that is why the two Markdown blocks are swapped by an option's `set`, and why `usage-limits`
